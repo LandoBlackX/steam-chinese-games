@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-11-28T17:27:08.083912"
+    "updated": "2026-11-29T22:09:05.008132"
   },
   "games": {
     "570": {
@@ -325274,6 +325274,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-11-28T17:21:43.930927"
+    },
+    "1857020": {
+      "appid": 1857020,
+      "name": "Escort Simulator 2",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-11-29T22:04:02.009074"
     }
   }
 }
