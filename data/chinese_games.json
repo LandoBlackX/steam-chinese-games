@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-11-29T22:09:05.008132"
+    "updated": "2026-11-30T04:02:58.685484"
   },
   "games": {
     "570": {
@@ -325282,6 +325282,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-11-29T22:04:02.009074"
+    },
+    "1859550": {
+      "appid": 1859550,
+      "name": "Raise",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-11-30T03:57:13.700578"
     }
   }
 }
