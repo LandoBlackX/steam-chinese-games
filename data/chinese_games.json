@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-11-30T04:02:58.685484"
+    "updated": "2026-12-01T05:34:18.267632"
   },
   "games": {
     "570": {
@@ -325290,6 +325290,38 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-11-30T03:57:13.700578"
+    },
+    "1869770": {
+      "appid": 1869770,
+      "name": "Starlab",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-01T05:28:25.046697"
+    },
+    "1870300": {
+      "appid": 1870300,
+      "name": "SOVL: Fantasy Warfare",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-01T05:28:27.283802"
+    },
+    "1871260": {
+      "appid": 1871260,
+      "name": "Lyara",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-01T05:28:34.259956"
+    },
+    "1872970": {
+      "appid": 1872970,
+      "name": "餐车帝国",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-01T05:28:46.820570"
     }
   }
 }
