@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-01T05:34:18.267632"
+    "updated": "2026-12-02T01:08:27.794766"
   },
   "games": {
     "570": {
@@ -90130,6 +90130,14 @@
       "supports_chinese": false,
       "supports_cards": true,
       "last_checked": "2026-11-21T20:46:37.617258"
+    },
+    "1876280": {
+      "appid": 1876280,
+      "name": "PAIcom (furry computer assistant)",
+      "type": "game",
+      "supports_chinese": false,
+      "supports_cards": true,
+      "last_checked": "2026-12-02T01:02:57.582721"
     }
   }
 }

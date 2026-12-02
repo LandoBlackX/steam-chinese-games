@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-01T05:34:18.267632"
+    "updated": "2026-12-02T01:08:27.794766"
   },
   "games": {
     "570": {
@@ -325322,6 +325322,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-01T05:28:46.820570"
+    },
+    "1879270": {
+      "appid": 1879270,
+      "name": "Into the Crypt",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-02T01:08:20.255450"
     }
   }
 }
