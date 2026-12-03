@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-02T01:08:27.794766"
+    "updated": "2026-12-03T22:06:34.042320"
   },
   "games": {
     "570": {
@@ -325330,6 +325330,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-02T01:08:20.255450"
+    },
+    "1887400": {
+      "appid": 1887400,
+      "name": "安东爆破",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-03T22:00:58.881904"
     }
   }
 }
