@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-03T22:06:34.042320"
+    "updated": "2026-12-04T11:05:28.814293"
   },
   "games": {
     "570": {
@@ -325338,6 +325338,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-03T22:00:58.881904"
+    },
+    "1892620": {
+      "appid": 1892620,
+      "name": "CEO",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-04T11:00:05.402406"
+    },
+    "1893000": {
+      "appid": 1893000,
+      "name": "The Secrets of the Forest",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-04T11:00:07.818455"
     }
   }
 }
