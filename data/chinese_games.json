@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-04T11:05:28.814293"
+    "updated": "2026-12-04T19:44:22.888639"
   },
   "games": {
     "570": {
@@ -325354,6 +325354,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-04T11:00:07.818455"
+    },
+    "1901780": {
+      "appid": 1901780,
+      "name": "Routine Feat / Бытовой подвиг",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-04T19:39:14.309398"
     }
   }
 }
