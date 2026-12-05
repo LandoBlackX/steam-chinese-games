@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-04T19:44:22.888639"
+    "updated": "2026-12-05T11:36:11.358521"
   },
   "games": {
     "570": {
@@ -325362,6 +325362,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-04T19:39:14.309398"
+    },
+    "1911760": {
+      "appid": 1911760,
+      "name": "SeaDogs Of Nassau",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-05T11:30:58.126992"
     }
   }
 }
