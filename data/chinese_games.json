@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-05T11:36:11.358521"
+    "updated": "2026-12-05T19:57:46.747570"
   },
   "games": {
     "570": {
@@ -325370,6 +325370,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-05T11:30:58.126992"
+    },
+    "1918410": {
+      "appid": 1918410,
+      "name": "Ball Pain",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-05T19:52:33.849858"
+    },
+    "1919410": {
+      "appid": 1919410,
+      "name": "Hero Dungeon",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-05T19:57:42.703505"
     }
   }
 }
