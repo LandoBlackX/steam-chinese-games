@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-05T19:57:46.747570"
+    "updated": "2026-12-06T01:34:53.890853"
   },
   "games": {
     "570": {
@@ -90138,6 +90138,14 @@
       "supports_chinese": false,
       "supports_cards": true,
       "last_checked": "2026-12-02T01:02:57.582721"
+    },
+    "1922740": {
+      "appid": 1922740,
+      "name": "Crisis in the Kremlin: The Cold War",
+      "type": "game",
+      "supports_chinese": false,
+      "supports_cards": true,
+      "last_checked": "2026-12-06T01:29:40.479493"
     }
   }
 }
