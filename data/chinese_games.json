@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-06T01:34:53.890853"
+    "updated": "2026-12-06T18:38:11.806443"
   },
   "games": {
     "570": {
@@ -325386,6 +325386,46 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-05T19:57:42.703505"
+    },
+    "1930380": {
+      "appid": 1930380,
+      "name": "Chico's Family-Friendly Circus",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-06T18:32:36.349362"
+    },
+    "1931860": {
+      "appid": 1931860,
+      "name": "OctaRace",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-06T18:32:50.570217"
+    },
+    "1931890": {
+      "appid": 1931890,
+      "name": "Trivia Party",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-06T18:32:50.832378"
+    },
+    "1932360": {
+      "appid": 1932360,
+      "name": "Death Duel VR",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-06T18:32:53.344484"
+    },
+    "1932380": {
+      "appid": 1932380,
+      "name": "Sucronomicon",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-06T18:32:53.456289"
     }
   }
 }
