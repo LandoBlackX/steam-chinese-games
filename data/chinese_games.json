@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-06T18:38:11.806443"
+    "updated": "2026-12-07T09:31:03.441556"
   },
   "games": {
     "570": {
@@ -325426,6 +325426,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-06T18:32:53.456289"
+    },
+    "1946060": {
+      "appid": 1946060,
+      "name": "EvilTrap",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-07T09:31:01.142480"
     }
   }
 }
