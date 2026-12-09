@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-08T21:47:02.571286"
+    "updated": "2026-12-09T06:30:19.793431"
   },
   "games": {
     "570": {
@@ -325442,6 +325442,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-07T23:35:27.789260"
+    },
+    "1967610": {
+      "appid": 1967610,
+      "name": "Turok: Origins",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-09T06:30:16.770689"
     }
   }
 }
