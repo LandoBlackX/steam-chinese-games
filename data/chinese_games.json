@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-09T06:30:19.793431"
+    "updated": "2026-12-09T22:07:56.047326"
   },
   "games": {
     "570": {
@@ -325450,6 +325450,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-09T06:30:16.770689"
+    },
+    "1970220": {
+      "appid": 1970220,
+      "name": "Walk Hero",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-09T22:02:40.441730"
+    },
+    "1971470": {
+      "appid": 1971470,
+      "name": "三圣石传说",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-09T22:02:45.888266"
     }
   }
 }
