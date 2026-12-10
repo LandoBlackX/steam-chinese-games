@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-09T22:07:56.047326"
+    "updated": "2026-12-10T10:22:46.994372"
   },
   "games": {
     "570": {
@@ -325466,6 +325466,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-09T22:02:45.888266"
+    },
+    "1975520": {
+      "appid": 1975520,
+      "name": "碎星矿业公司",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-10T10:17:25.737815"
     }
   }
 }

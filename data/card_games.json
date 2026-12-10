@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-09T22:07:56.047326"
+    "updated": "2026-12-10T10:22:46.994372"
   },
   "games": {
     "570": {
@@ -90154,6 +90154,14 @@
       "supports_chinese": false,
       "supports_cards": true,
       "last_checked": "2026-12-08T21:46:16.972114"
+    },
+    "1977050": {
+      "appid": 1977050,
+      "name": "My Furry Maid 🐾",
+      "type": "game",
+      "supports_chinese": false,
+      "supports_cards": true,
+      "last_checked": "2026-12-10T10:17:34.173614"
     }
   }
 }
