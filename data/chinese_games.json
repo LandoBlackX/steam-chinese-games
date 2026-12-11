@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-11T04:13:44.190426"
+    "updated": "2026-12-11T21:49:40.917475"
   },
   "games": {
     "570": {
@@ -325482,6 +325482,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-11T04:13:35.439787"
+    },
+    "1986440": {
+      "appid": 1986440,
+      "name": "The Finally รักเราชั่วนิรันดร์",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-11T21:44:16.227212"
     }
   }
 }
