@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-12T11:50:17.238110"
+    "updated": "2026-12-13T03:57:45.308629"
   },
   "games": {
     "570": {
@@ -325498,6 +325498,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-12T11:44:51.584581"
+    },
+    "2000980": {
+      "appid": 2000980,
+      "name": "Maku",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-13T03:57:34.484064"
     }
   }
 }
