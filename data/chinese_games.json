@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-13T03:57:45.308629"
+    "updated": "2026-12-14T08:36:34.938151"
   },
   "games": {
     "570": {
@@ -325506,6 +325506,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-13T03:57:34.484064"
+    },
+    "2011180": {
+      "appid": 2011180,
+      "name": "Terminus Historia | 境界戦役",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-14T08:31:16.283643"
+    },
+    "2014160": {
+      "appid": 2014160,
+      "name": "Dock King",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-14T08:36:31.149462"
     }
   }
 }
