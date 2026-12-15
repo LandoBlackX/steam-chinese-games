@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-14T08:36:34.938151"
+    "updated": "2026-12-15T06:10:51.061372"
   },
   "games": {
     "570": {
@@ -325522,6 +325522,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-14T08:36:31.149462"
+    },
+    "2016960": {
+      "appid": 2016960,
+      "name": "STREAM WAR",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-15T06:05:23.483480"
+    },
+    "2019700": {
+      "appid": 2019700,
+      "name": "New Citizen - Alpha",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-15T06:10:42.680843"
     }
   }
 }
