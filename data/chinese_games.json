@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-15T06:10:51.061372"
+    "updated": "2026-12-16T14:04:57.088114"
   },
   "games": {
     "570": {
@@ -325538,6 +325538,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-15T06:10:42.680843"
+    },
+    "2051050": {
+      "appid": 2051050,
+      "name": "Damoria",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-16T13:59:33.079774"
+    },
+    "2051060": {
+      "appid": 2051060,
+      "name": "SpaceInvasion",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-16T13:59:33.308714"
     }
   }
 }
