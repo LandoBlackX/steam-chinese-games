@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-16T14:04:57.088114"
+    "updated": "2026-12-16T22:05:16.108378"
   },
   "games": {
     "570": {
@@ -325554,6 +325554,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-16T13:59:33.308714"
+    },
+    "2058670": {
+      "appid": 2058670,
+      "name": "Viking Life",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-16T22:04:44.520839"
+    },
+    "2060170": {
+      "appid": 2060170,
+      "name": "Solas City Heroes",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-16T22:04:50.374528"
     }
   }
 }
