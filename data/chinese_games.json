@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-17T02:16:04.203796"
+    "updated": "2026-12-17T09:21:11.854639"
   },
   "games": {
     "570": {
@@ -325586,6 +325586,14 @@
       "supports_chinese": true,
       "supports_cards": true,
       "last_checked": "2026-12-17T02:15:54.348291"
+    },
+    "2068030": {
+      "appid": 2068030,
+      "name": "Kring",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-17T09:15:56.803455"
     }
   }
 }
