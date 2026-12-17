@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-16T22:05:16.108378"
+    "updated": "2026-12-17T02:16:04.203796"
   },
   "games": {
     "570": {
@@ -90162,6 +90162,14 @@
       "supports_chinese": false,
       "supports_cards": true,
       "last_checked": "2026-12-10T10:17:34.173614"
+    },
+    "2065800": {
+      "appid": 2065800,
+      "name": "Defending Lydia Collier",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": true,
+      "last_checked": "2026-12-17T02:15:54.348291"
     }
   }
 }

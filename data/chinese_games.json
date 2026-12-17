@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-16T22:05:16.108378"
+    "updated": "2026-12-17T02:16:04.203796"
   },
   "games": {
     "570": {
@@ -325570,6 +325570,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-16T22:04:50.374528"
+    },
+    "2062940": {
+      "appid": 2062940,
+      "name": "Territory",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-17T02:15:19.173746"
+    },
+    "2065800": {
+      "appid": 2065800,
+      "name": "Defending Lydia Collier",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": true,
+      "last_checked": "2026-12-17T02:15:54.348291"
     }
   }
 }
