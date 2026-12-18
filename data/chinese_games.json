@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-18T13:40:31.862481"
+    "updated": "2026-12-18T18:41:20.631093"
   },
   "games": {
     "570": {
@@ -325626,6 +325626,30 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-18T13:40:11.894980"
+    },
+    "2100410": {
+      "appid": 2100410,
+      "name": "The Last Trophy",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-18T18:41:01.609792"
+    },
+    "2102300": {
+      "appid": 2102300,
+      "name": "Eternal Mist",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-18T18:41:14.106398"
+    },
+    "2102530": {
+      "appid": 2102530,
+      "name": "Mega Fast Food: A Fast Food Simulator Game",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-18T18:41:15.786119"
     }
   }
 }
