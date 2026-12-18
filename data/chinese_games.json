@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-18T00:13:10.700265"
+    "updated": "2026-12-18T13:40:31.862481"
   },
   "games": {
     "570": {
@@ -325618,6 +325618,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-18T00:12:53.909178"
+    },
+    "2095450": {
+      "appid": 2095450,
+      "name": "Tiny Tactics",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-18T13:40:11.894980"
     }
   }
 }
