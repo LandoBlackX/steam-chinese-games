@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-17T16:18:33.972234"
+    "updated": "2026-12-18T00:13:10.700265"
   },
   "games": {
     "570": {
@@ -325602,6 +325602,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-17T16:18:11.393763"
+    },
+    "2083160": {
+      "appid": 2083160,
+      "name": "逐暗之光",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-18T00:12:30.351953"
+    },
+    "2086050": {
+      "appid": 2086050,
+      "name": "Oh So Hero!",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-18T00:12:53.909178"
     }
   }
 }
