@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-19T18:06:45.472747"
+    "updated": "2026-12-19T21:56:13.604621"
   },
   "games": {
     "570": {
@@ -325690,6 +325690,30 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-19T18:06:42.913591"
+    },
+    "2131550": {
+      "appid": 2131550,
+      "name": "Fishing Online",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-19T21:55:45.497798"
+    },
+    "2132190": {
+      "appid": 2132190,
+      "name": "Capoeirogue",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-19T21:55:49.685619"
+    },
+    "2133570": {
+      "appid": 2133570,
+      "name": "SpaceSlog",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-19T21:56:00.173251"
     }
   }
 }
