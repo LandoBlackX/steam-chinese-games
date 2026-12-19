@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-19T13:52:50.666150"
+    "updated": "2026-12-19T18:06:45.472747"
   },
   "games": {
     "570": {
@@ -325674,6 +325674,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-19T13:52:49.564643"
+    },
+    "2125110": {
+      "appid": 2125110,
+      "name": "Brazilian Street Food Simulator",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-19T18:06:19.796241"
+    },
+    "2129020": {
+      "appid": 2129020,
+      "name": "Last Christmas",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-19T18:06:42.913591"
     }
   }
 }
