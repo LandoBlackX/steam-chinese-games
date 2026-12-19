@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-18T18:41:20.631093"
+    "updated": "2026-12-19T01:56:29.476407"
   },
   "games": {
     "570": {
@@ -325650,6 +325650,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-18T18:41:15.786119"
+    },
+    "2110840": {
+      "appid": 2110840,
+      "name": "Legends of Amberland II: The Song of Trees",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-19T01:56:11.146346"
     }
   }
 }
