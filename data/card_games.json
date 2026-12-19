@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-19T07:27:19.926984"
+    "updated": "2026-12-19T13:52:50.666150"
   },
   "games": {
     "570": {
@@ -90170,6 +90170,14 @@
       "supports_chinese": true,
       "supports_cards": true,
       "last_checked": "2026-12-17T02:15:54.348291"
+    },
+    "2121510": {
+      "appid": 2121510,
+      "name": "Tenebris Somnia",
+      "type": "game",
+      "supports_chinese": false,
+      "supports_cards": true,
+      "last_checked": "2026-12-19T13:52:29.756079"
     }
   }
 }
