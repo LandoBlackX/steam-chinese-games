@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-19T01:56:29.476407"
+    "updated": "2026-12-19T07:27:19.926984"
   },
   "games": {
     "570": {
@@ -325658,6 +325658,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-19T01:56:11.146346"
+    },
+    "2116120": {
+      "appid": 2116120,
+      "name": "Incursion Red River",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-19T07:27:01.563164"
     }
   }
 }
