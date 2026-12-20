@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-20T16:49:19.513801"
+    "updated": "2026-12-20T20:30:27.919976"
   },
   "games": {
     "570": {
@@ -325722,6 +325722,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-20T16:49:17.068938"
+    },
+    "2159090": {
+      "appid": 2159090,
+      "name": "3D Train Studio V9",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-20T20:30:07.690306"
     }
   }
 }
