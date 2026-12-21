@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-21T06:52:00.582770"
+    "updated": "2026-12-21T16:37:52.722393"
   },
   "games": {
     "570": {
@@ -325762,6 +325762,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-21T06:51:58.114705"
+    },
+    "2179480": {
+      "appid": 2179480,
+      "name": "Ardem",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-21T16:37:51.506995"
     }
   }
 }
