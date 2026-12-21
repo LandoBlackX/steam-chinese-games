@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-20T20:30:27.919976"
+    "updated": "2026-12-21T06:52:00.582770"
   },
   "games": {
     "570": {
@@ -325730,6 +325730,38 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-20T20:30:07.690306"
+    },
+    "2170650": {
+      "appid": 2170650,
+      "name": "Mobilization",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-21T06:51:42.006817"
+    },
+    "2173300": {
+      "appid": 2173300,
+      "name": "Skull Survivor",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-21T06:51:52.442644"
+    },
+    "2174430": {
+      "appid": 2174430,
+      "name": "Welcome to Lightford",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-21T06:51:57.977152"
+    },
+    "2174510": {
+      "appid": 2174510,
+      "name": "Backseat Champions",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-21T06:51:58.114705"
     }
   }
 }
