@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-21T16:37:52.722393"
+    "updated": "2026-12-22T13:28:25.897947"
   },
   "games": {
     "570": {
@@ -325770,6 +325770,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-21T16:37:51.506995"
+    },
+    "2193490": {
+      "appid": 2193490,
+      "name": "First Cut: Samurai Duel",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-22T13:28:04.137672"
     }
   }
 }
