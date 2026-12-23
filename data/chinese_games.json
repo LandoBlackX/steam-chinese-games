@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-23T01:03:47.990413"
+    "updated": "2026-12-23T07:01:47.695912"
   },
   "games": {
     "570": {
@@ -325834,6 +325834,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-23T01:03:43.724068"
+    },
+    "2209340": {
+      "appid": 2209340,
+      "name": "Have You Herd?",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-23T07:01:31.355307"
     }
   }
 }
