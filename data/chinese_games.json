@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-23T14:43:19.486787"
+    "updated": "2026-12-23T20:30:08.371136"
   },
   "games": {
     "570": {
@@ -325858,6 +325858,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-23T14:42:46.603527"
+    },
+    "2220750": {
+      "appid": 2220750,
+      "name": "Color Invader VR",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-23T20:29:42.618688"
     }
   }
 }
