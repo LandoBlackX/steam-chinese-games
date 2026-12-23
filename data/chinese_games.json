@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-23T07:01:47.695912"
+    "updated": "2026-12-23T14:43:19.486787"
   },
   "games": {
     "570": {
@@ -325842,6 +325842,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-23T07:01:31.355307"
+    },
+    "2212400": {
+      "appid": 2212400,
+      "name": "Gemion Function",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-23T14:42:43.701962"
+    },
+    "2212620": {
+      "appid": 2212620,
+      "name": "Island Detector",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-23T14:42:46.603527"
     }
   }
 }
