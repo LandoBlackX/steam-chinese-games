@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-24T16:10:23.316725"
+    "updated": "2026-12-24T21:53:41.700452"
   },
   "games": {
     "570": {
@@ -325914,6 +325914,30 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-24T16:10:03.780562"
+    },
+    "2239670": {
+      "appid": 2239670,
+      "name": "Glory To The Heroes™",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-24T21:52:56.987897"
+    },
+    "2240300": {
+      "appid": 2240300,
+      "name": "Ghouls Of Divinity",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-24T21:53:11.845355"
+    },
+    "2241380": {
+      "appid": 2241380,
+      "name": "Ancient Kingdoms",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-24T21:53:18.902807"
     }
   }
 }
