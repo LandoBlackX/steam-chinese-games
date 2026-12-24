@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-23T20:30:08.371136"
+    "updated": "2026-12-24T01:11:33.056374"
   },
   "games": {
     "570": {
@@ -325866,6 +325866,30 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-23T20:29:42.618688"
+    },
+    "2224760": {
+      "appid": 2224760,
+      "name": "Island Bender",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-24T01:11:06.718228"
+    },
+    "2225010": {
+      "appid": 2225010,
+      "name": "Plague: London 1665",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-24T01:11:07.812949"
+    },
+    "2227130": {
+      "appid": 2227130,
+      "name": "Caves of Lore",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-24T01:11:28.636794"
     }
   }
 }
