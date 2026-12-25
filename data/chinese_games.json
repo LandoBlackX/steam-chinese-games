@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-25T02:11:43.681077"
+    "updated": "2026-12-25T17:06:20.143572"
   },
   "games": {
     "570": {
@@ -325954,6 +325954,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-25T02:11:31.569165"
+    },
+    "2257460": {
+      "appid": 2257460,
+      "name": "File Destined",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-25T17:06:01.161254"
     }
   }
 }
