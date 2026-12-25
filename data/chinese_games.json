@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-24T21:53:41.700452"
+    "updated": "2026-12-25T02:11:43.681077"
   },
   "games": {
     "570": {
@@ -325938,6 +325938,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-24T21:53:18.902807"
+    },
+    "2248620": {
+      "appid": 2248620,
+      "name": "The Economy Bros",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-25T02:11:29.130905"
+    },
+    "2249160": {
+      "appid": 2249160,
+      "name": "September 7th",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-25T02:11:31.569165"
     }
   }
 }
