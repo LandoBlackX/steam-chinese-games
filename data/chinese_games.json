@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-26T20:00:11.363401"
+    "updated": "2026-12-26T23:26:55.938514"
   },
   "games": {
     "570": {
@@ -326026,6 +326026,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-26T20:00:08.964303"
+    },
+    "2288760": {
+      "appid": 2288760,
+      "name": "Night Run EX",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-26T23:26:30.778585"
+    },
+    "2291530": {
+      "appid": 2291530,
+      "name": "My Summer Jobs: Dialing for Dreams!",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-26T23:26:48.569219"
     }
   }
 }
