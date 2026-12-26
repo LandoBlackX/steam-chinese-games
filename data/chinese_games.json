@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-26T08:33:38.707546"
+    "updated": "2026-12-26T15:35:37.136933"
   },
   "games": {
     "570": {
@@ -325978,6 +325978,30 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-26T08:33:36.373129"
+    },
+    "2276180": {
+      "appid": 2276180,
+      "name": "ONENELLEMOO",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-26T15:35:17.274163"
+    },
+    "2276810": {
+      "appid": 2276810,
+      "name": "JunkTok: Paranormal Investigators Challenge",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-26T15:35:19.390005"
+    },
+    "2278200": {
+      "appid": 2278200,
+      "name": "小仙日记",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-26T15:35:24.573657"
     }
   }
 }
