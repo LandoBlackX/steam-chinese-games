@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-25T17:06:20.143572"
+    "updated": "2026-12-26T08:33:38.707546"
   },
   "games": {
     "570": {
@@ -325962,6 +325962,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-25T17:06:01.161254"
+    },
+    "2274050": {
+      "appid": 2274050,
+      "name": "StarMetalCrusaders",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-26T08:33:30.568070"
+    },
+    "2275440": {
+      "appid": 2275440,
+      "name": "Solar Nations 2",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-26T08:33:36.373129"
     }
   }
 }
