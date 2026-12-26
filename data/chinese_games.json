@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-26T15:35:37.136933"
+    "updated": "2026-12-26T20:00:11.363401"
   },
   "games": {
     "570": {
@@ -326002,6 +326002,30 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-26T15:35:24.573657"
+    },
+    "2282840": {
+      "appid": 2282840,
+      "name": "AGIS",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-26T19:59:42.552147"
+    },
+    "2283070": {
+      "appid": 2283070,
+      "name": "Mega Giga Cookie Destroyer TD",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-26T19:59:44.921557"
+    },
+    "2286230": {
+      "appid": 2286230,
+      "name": "Galactic Economy",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-26T20:00:08.964303"
     }
   }
 }
