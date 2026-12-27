@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-27T11:06:15.955359"
+    "updated": "2026-12-27T17:25:34.260178"
   },
   "games": {
     "570": {
@@ -326058,6 +326058,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-27T11:06:15.269877"
+    },
+    "2304170": {
+      "appid": 2304170,
+      "name": "Because I Love Her",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-27T17:25:04.599606"
+    },
+    "2304860": {
+      "appid": 2304860,
+      "name": "KILLNETIC",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-27T17:25:09.359762"
     }
   }
 }
