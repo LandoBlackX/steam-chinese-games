@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-26T23:26:55.938514"
+    "updated": "2026-12-27T11:06:15.955359"
   },
   "games": {
     "570": {
@@ -326042,6 +326042,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-26T23:26:48.569219"
+    },
+    "2298960": {
+      "appid": 2298960,
+      "name": "The Mimic: Magic Prop Hunt",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-27T11:05:46.890480"
+    },
+    "2303200": {
+      "appid": 2303200,
+      "name": "DarkSwarm（黑暗虫群）",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-27T11:06:15.269877"
     }
   }
 }
