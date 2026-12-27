@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-27T17:25:34.260178"
+    "updated": "2026-12-27T21:56:10.548621"
   },
   "games": {
     "570": {
@@ -326074,6 +326074,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-27T17:25:09.359762"
+    },
+    "2309730": {
+      "appid": 2309730,
+      "name": "戏剧之路：风的开始",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-27T21:55:49.036025"
     }
   }
 }
