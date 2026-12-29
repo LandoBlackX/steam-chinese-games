@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-28T09:22:18.143369"
+    "updated": "2026-12-29T12:04:17.605392"
   },
   "games": {
     "570": {
@@ -326106,6 +326106,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-28T09:21:55.715203"
+    },
+    "2336250": {
+      "appid": 2336250,
+      "name": "Stop the Crawl",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-29T12:04:02.290319"
     }
   }
 }
