@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-30T09:02:59.198452"
+    "updated": "2026-12-30T22:46:41.158673"
   },
   "games": {
     "570": {
@@ -326162,6 +326162,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-30T09:02:50.649367"
+    },
+    "2360730": {
+      "appid": 2360730,
+      "name": "The Way Home - A Typing Adventure",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-30T22:45:58.445927"
     }
   }
 }
