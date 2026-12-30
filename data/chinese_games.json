@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-30T01:15:18.411611"
+    "updated": "2026-12-30T09:02:59.198452"
   },
   "games": {
     "570": {
@@ -326146,6 +326146,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-30T01:15:15.031877"
+    },
+    "2352960": {
+      "appid": 2352960,
+      "name": "Squid Grid",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-30T09:02:48.305359"
+    },
+    "2353640": {
+      "appid": 2353640,
+      "name": "Virus Infinite",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-30T09:02:50.649367"
     }
   }
 }
