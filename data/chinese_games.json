@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-29T19:47:10.750389"
+    "updated": "2026-12-30T01:15:18.411611"
   },
   "games": {
     "570": {
@@ -326122,6 +326122,30 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-29T19:47:06.656548"
+    },
+    "2346760": {
+      "appid": 2346760,
+      "name": "Inpulse",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-30T01:14:56.200104"
+    },
+    "2347190": {
+      "appid": 2347190,
+      "name": "Lunar Legacy",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-30T01:15:00.192002"
+    },
+    "2349110": {
+      "appid": 2349110,
+      "name": "Lunar Wardens",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-30T01:15:15.031877"
     }
   }
 }
