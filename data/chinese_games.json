@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-30T22:46:41.158673"
+    "updated": "2026-12-31T03:29:07.209407"
   },
   "games": {
     "570": {
@@ -326170,6 +326170,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-30T22:45:58.445927"
+    },
+    "2366290": {
+      "appid": 2366290,
+      "name": "Ants in Space!",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-31T03:28:49.508171"
     }
   }
 }
