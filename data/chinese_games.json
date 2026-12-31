@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-31T11:59:48.260195"
+    "updated": "2026-12-31T19:33:41.189684"
   },
   "games": {
     "570": {
@@ -326202,6 +326202,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-31T11:59:37.551807"
+    },
+    "2377020": {
+      "appid": 2377020,
+      "name": "不屈之人：觉醒",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-31T19:33:27.006236"
+    },
+    "2378100": {
+      "appid": 2378100,
+      "name": "Legacy of Allard",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-31T19:33:34.396069"
     }
   }
 }
