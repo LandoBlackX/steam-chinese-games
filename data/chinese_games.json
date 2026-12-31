@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-31T03:29:07.209407"
+    "updated": "2026-12-31T11:59:48.260195"
   },
   "games": {
     "570": {
@@ -326178,6 +326178,30 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-31T03:28:49.508171"
+    },
+    "2371450": {
+      "appid": 2371450,
+      "name": "Ocean Explorer",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-31T11:59:32.534325"
+    },
+    "2371900": {
+      "appid": 2371900,
+      "name": "Pirate Plight",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-31T11:59:35.338605"
+    },
+    "2372190": {
+      "appid": 2372190,
+      "name": "Cloud Realms",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2026-12-31T11:59:37.551807"
     }
   }
 }
