@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2026-12-31T19:33:41.189684"
+    "updated": "2027-01-01T01:15:37.384968"
   },
   "games": {
     "570": {
@@ -326218,6 +326218,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2026-12-31T19:33:34.396069"
+    },
+    "2383960": {
+      "appid": 2383960,
+      "name": "Shroom Siege",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2027-01-01T01:15:35.824446"
     }
   }
 }
