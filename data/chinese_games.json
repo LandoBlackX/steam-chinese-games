@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2027-01-01T01:15:37.384968"
+    "updated": "2027-01-01T23:18:32.046649"
   },
   "games": {
     "570": {
@@ -326226,6 +326226,14 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2027-01-01T01:15:35.824446"
+    },
+    "2398140": {
+      "appid": 2398140,
+      "name": "Bail Force: Cyberpunk Bounty Hunters",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2027-01-01T23:18:24.174905"
     }
   }
 }
