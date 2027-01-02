@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "updated": "2027-01-01T23:18:32.046649"
+    "updated": "2027-01-02T04:45:14.363767"
   },
   "games": {
     "570": {
@@ -326234,6 +326234,22 @@
       "supports_chinese": true,
       "supports_cards": false,
       "last_checked": "2027-01-01T23:18:24.174905"
+    },
+    "2401910": {
+      "appid": 2401910,
+      "name": "Dart Racer",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2027-01-02T04:45:00.513920"
+    },
+    "2402500": {
+      "appid": 2402500,
+      "name": "Hayaku!暗影孤岛",
+      "type": "game",
+      "supports_chinese": true,
+      "supports_cards": false,
+      "last_checked": "2027-01-02T04:45:02.208604"
     }
   }
 }
